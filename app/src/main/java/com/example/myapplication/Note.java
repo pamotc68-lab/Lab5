@@ -1,0 +1,16 @@
+package com.example.myapplication;
+
+public abstract class Note {
+    private String title;
+    private String createdDate;
+
+    public abstract void getSummary();
+    public String getTitle()
+    {return title;}
+    public void setTitle(String title)
+    {this.title = title;}
+    public String getCreatedDate()
+    {return createdDate;}
+    public void setCreatedDate(String createdDate)
+    {this.createdDate = createdDate;}
+}
